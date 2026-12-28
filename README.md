@@ -1,6 +1,6 @@
-# IPL 2027 Auction Simulator
+# IPL 2027 Auction Simulator - Don't blame me for what the think tank actually did!
 
-A Numba-accelerated **Monte Carlo auction simulator** for the IPL 2027 mini-auction. It simulates **10,000** full auction runs with **100% endogenous valuations**, that is, no historical auction prices or retention fees are used anywhere in scoring or bidding. All player prices emerge dynamically from recency-weighted T20 statistics, league-strength translation, squad-template gaps, live scarcity (Value Over Replacement Remaining), remaining spendable purses, and strategic rival bidding.
+A **Monte Carlo auction simulator** for the IPL 2027 mini-auction. It simulates **10,000** full auction runs with **100% endogenous valuations**, that is, no historical auction prices or retention fees are used anywhere in scoring or bidding. All player prices emerge dynamically from recency-weighted T20 statistics, league-strength translation, squad-template gaps, live scarcity (Value Over Replacement Remaining), remaining spendable purses, and strategic rival bidding.
 
 ---
 
