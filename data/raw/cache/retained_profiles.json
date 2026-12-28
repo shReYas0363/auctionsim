@@ -1,0 +1,1094 @@
+{
+  "92": {
+    "full_name": "Ruturaj Gaikwad",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "108": {
+    "full_name": "Sanju Samson",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "109": {
+    "full_name": "Kartik Sharma",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "88": {
+    "full_name": "Shivam Dube",
+    "team": "CSK",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "104": {
+    "full_name": "Noor Ahmad",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Unorthodox"
+  },
+  "17": {
+    "full_name": "Liam Livingstone",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "85": {
+    "full_name": "Rahul Chahar",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "99": {
+    "full_name": "Anshul Kamboj",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "9": {
+    "full_name": "Jack Edwards",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "84": {
+    "full_name": "Dewald Brevis",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "95": {
+    "full_name": "Gurjapneet Singh",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "97": {
+    "full_name": "Akeal Hosein",
+    "team": "CSK",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "106": {
+    "full_name": "Jamie Overton",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "101": {
+    "full_name": "Sarfaraz Khan",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "103": {
+    "full_name": "Ayush Mhatre",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "86": {
+    "full_name": "Mukesh Choudhary",
+    "team": "CSK",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "93": {
+    "full_name": "Ramakrishna Ghosh",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "94": {
+    "full_name": "Shreyas Gopal",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "107": {
+    "full_name": "Urvil Patel",
+    "team": "CSK",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "43": {
+    "full_name": "Axar Patel",
+    "team": "DC",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "261": {
+    "full_name": "Rishabh Pant",
+    "team": "DC",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "45": {
+    "full_name": "KL Rahul",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "52": {
+    "full_name": "Tristan Stubbs",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "37": {
+    "full_name": "Auqib Nabi",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "34": {
+    "full_name": "Mukesh Kumar",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "48": {
+    "full_name": "Ashutosh Sharma",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "36": {
+    "full_name": "David Miller",
+    "team": "DC",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "33": {
+    "full_name": "Kyle Jamieson",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "40": {
+    "full_name": "Lungi Ngidi",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "47": {
+    "full_name": "Sameer Rizvi",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "49": {
+    "full_name": "Prithvi Shaw",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "41": {
+    "full_name": "Vipraj Nigam",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "53": {
+    "full_name": "Madhav Tiwari",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "2": {
+    "full_name": "Zeeshan Ansari",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "54": {
+    "full_name": "Tripurana Vijay",
+    "team": "DC",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "235": {
+    "full_name": "Rashid Khan",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "227": {
+    "full_name": "Shubman Gill",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "225": {
+    "full_name": "Jos Buttler",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "243": {
+    "full_name": "Mohammed Siraj",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "234": {
+    "full_name": "Kagiso Rabada",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "230": {
+    "full_name": "Prasidh Krishna",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "238": {
+    "full_name": "Sai Sudharsan",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "228": {
+    "full_name": "Jason Holder",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "22": {
+    "full_name": "Harshal Patel",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "245": {
+    "full_name": "Rahul Tewatia",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "246": {
+    "full_name": "Washington Sundar",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "232": {
+    "full_name": "Glenn Phillips",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "237": {
+    "full_name": "Sai Kishore",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "223": {
+    "full_name": "Tom Banton",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "222": {
+    "full_name": "Arshad Khan",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "189": {
+    "full_name": "Suryansh Shedge",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "240": {
+    "full_name": "Ashok Sharma",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "248": {
+    "full_name": "Jayant Yadav",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "231": {
+    "full_name": "Kumar Kushagra",
+    "team": "GT",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "236": {
+    "full_name": "Anuj Rawat",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": null
+  },
+  "244": {
+    "full_name": "Manav Suthar",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "242": {
+    "full_name": "Nishant Sindhu",
+    "team": "GT",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "148": {
+    "full_name": "Cameron Green",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "165": {
+    "full_name": "Rinku Singh",
+    "team": "KKR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "152": {
+    "full_name": "Sunil Narine",
+    "team": "KKR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "144": {
+    "full_name": "Varun Chakaravarthy",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "159": {
+    "full_name": "Harshit Rana",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "158": {
+    "full_name": "Ramandeep Singh",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "156": {
+    "full_name": "Angkrish Raghuvanshi",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "142": {
+    "full_name": "Finn Allen",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "143": {
+    "full_name": "Vaibhav Arora",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "155": {
+    "full_name": "Rovman Powell",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "164": {
+    "full_name": "Tim Seifert",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "153": {
+    "full_name": "Manish Pandey",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "162": {
+    "full_name": "Anukul Roy",
+    "team": "KKR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "169": {
+    "full_name": "Kartik Tyagi",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "167": {
+    "full_name": "Prashant Solanki",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "160": {
+    "full_name": "Sarthak Ranjan",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "147": {
+    "full_name": "Saurabh Dubey",
+    "team": "KKR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Medium Fast"
+  },
+  "262": {
+    "full_name": "Nicholas Pooran",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "55": {
+    "full_name": "Kuldeep Yadav",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Unorthodox"
+  },
+  "273": {
+    "full_name": "Mayank Yadav",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "254": {
+    "full_name": "Josh Inglis",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "265": {
+    "full_name": "Abdul Samad",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "250": {
+    "full_name": "Ayush Badoni",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "259": {
+    "full_name": "Mohsin Khan",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "252": {
+    "full_name": "Mukul Choudhary",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "60": {
+    "full_name": "Sam Curran",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Medium Fast"
+  },
+  "266": {
+    "full_name": "Shahbaz Ahmed",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "263": {
+    "full_name": "Akshat Raghuwanshi",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "257": {
+    "full_name": "Aiden Markram",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "269": {
+    "full_name": "Akash Singh",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "271": {
+    "full_name": "Arjun Tendulkar",
+    "team": "LSG",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Medium Fast"
+  },
+  "255": {
+    "full_name": "Arshin Kulkarni",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "264": {
+    "full_name": "Digvesh Singh Rathi",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "274": {
+    "full_name": "Prince Yadav",
+    "team": "LSG",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "171": {
+    "full_name": "Arshdeep Singh",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "119": {
+    "full_name": "Jasprit Bumrah",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "141": {
+    "full_name": "Suryakumar Yadav",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "137": {
+    "full_name": "Rohit Sharma",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "140": {
+    "full_name": "Tilak Varma",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "122": {
+    "full_name": "Naman Dhir",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "125": {
+    "full_name": "Will Jacks",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "135": {
+    "full_name": "Sherfane Rutherford",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "136": {
+    "full_name": "Mitch Santner",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "139": {
+    "full_name": "Shardul Thakur",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "121": {
+    "full_name": "Quinton de Kock",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": null
+  },
+  "134": {
+    "full_name": "Ryan Rickelton",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "117": {
+    "full_name": "Corbin Bosch",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "126": {
+    "full_name": "Ashwani Kumar",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "138": {
+    "full_name": "Raghu Sharma",
+    "team": "MI",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "115": {
+    "full_name": "Raj Bawa",
+    "team": "MI",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "183": {
+    "full_name": "Shreyas Iyer",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "132": {
+    "full_name": "Hardik Pandya",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "177": {
+    "full_name": "Yuzvendra Chahal",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "191": {
+    "full_name": "Marcus Stoinis",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "190": {
+    "full_name": "Shashank Singh",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "180": {
+    "full_name": "Ben Dwarshuis",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "188": {
+    "full_name": "Prabhsimran Singh",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "172": {
+    "full_name": "Priyansh Arya",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "178": {
+    "full_name": "Cooper Connolly",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "174": {
+    "full_name": "Azmatullah Omarzai",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "194": {
+    "full_name": "Vijaykumar Vyshak",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "192": {
+    "full_name": "Yash Thakur",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "176": {
+    "full_name": "Harpreet Brar",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "224": {
+    "full_name": "Gurnoor Brar",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "193": {
+    "full_name": "Vishnu Vinod",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "175": {
+    "full_name": "Xavier Bartlett",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "182": {
+    "full_name": "Harnoor Singh",
+    "team": "PBKS",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "185": {
+    "full_name": "Musheer Khan",
+    "team": "PBKS",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "208": {
+    "full_name": "Virat Kohli",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "206": {
+    "full_name": "Josh Hazlewood",
+    "team": "RCB",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "214": {
+    "full_name": "Phil Salt",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "215": {
+    "full_name": "Jitesh Sharma",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "213": {
+    "full_name": "Rajat Patidar",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "197": {
+    "full_name": "Bhuvneshwar Kumar",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "207": {
+    "full_name": "Venkatesh Iyer",
+    "team": "RCB",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "200": {
+    "full_name": "Rasikh Dar",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "212": {
+    "full_name": "Krunal Pandya",
+    "team": "RCB",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "202": {
+    "full_name": "Yash Dayal",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "201": {
+    "full_name": "Tim David",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "216": {
+    "full_name": "Suyash Sharma",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "211": {
+    "full_name": "Devdutt Padikkal",
+    "team": "RCB",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "204": {
+    "full_name": "Jacob Duffy",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "220": {
+    "full_name": "Nuwan Thushara",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "217": {
+    "full_name": "Romario Shepherd",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "199": {
+    "full_name": "Jordan Cox",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "218": {
+    "full_name": "Abhinandan Singh",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "198": {
+    "full_name": "Kanishk Chouhan",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "210": {
+    "full_name": "Vicky Ostwal",
+    "team": "RCB",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "67": {
+    "full_name": "Yashasvi Jaiswal",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "68": {
+    "full_name": "Dhruv Jurel",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Spin"
+  },
+  "66": {
+    "full_name": "Ravindra Jadeja",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "61": {
+    "full_name": "Riyan Parag",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "56": {
+    "full_name": "Jofra Archer",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "267": {
+    "full_name": "Mohammad Shami",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "57": {
+    "full_name": "Ravi Bishnoi",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "79": {
+    "full_name": "Sandeep Sharma",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "58": {
+    "full_name": "Nandre Burger",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "77": {
+    "full_name": "Dasun Shanaka",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "81": {
+    "full_name": "Vaibhav Sooryavanshi",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "64": {
+    "full_name": "Donovan Ferreira",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "71": {
+    "full_name": "Sushant Mishra",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "63": {
+    "full_name": "Shubham Dubey",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "268": {
+    "full_name": "Manimaran Siddharth",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "72": {
+    "full_name": "Aman Rao",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "78": {
+    "full_name": "Brijesh Sharma",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "73": {
+    "full_name": "Lhuan-dr\u00e9 Pretorius",
+    "team": "RR",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "74": {
+    "full_name": "Yash Punja",
+    "team": "RR",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Leg Break"
+  },
+  "14": {
+    "full_name": "Heinrich Klaasen",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "6": {
+    "full_name": "Pat Cummins",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "25": {
+    "full_name": "Abhishek Sharma",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "13": {
+    "full_name": "Ishan Kishan",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Off Break"
+  },
+  "21": {
+    "full_name": "Nitish Kumar Reddy",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium Fast"
+  },
+  "39": {
+    "full_name": "Thangarasu Natarajan",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Medium Fast"
+  },
+  "83": {
+    "full_name": "Khaleel Ahmed",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Fast Medium"
+  },
+  "89": {
+    "full_name": "Nathan Ellis",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "3": {
+    "full_name": "Salil Arora",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": null
+  },
+  "7": {
+    "full_name": "Eshan Malinga",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Fast Medium"
+  },
+  "4": {
+    "full_name": "Brydon Carse",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Fast"
+  },
+  "29": {
+    "full_name": "Aniket Verma",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "8": {
+    "full_name": "Harsh Dubey",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Left Arm Orthodox"
+  },
+  "10": {
+    "full_name": "Krains Fuletra",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Unorthodox"
+  },
+  "12": {
+    "full_name": "Praful Hinge",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "26": {
+    "full_name": "Ravichandran Smaran",
+    "team": "SRH",
+    "batting_style": "Left Handed",
+    "bowling_style": "Right Arm Medium Pace"
+  },
+  "24": {
+    "full_name": "Sakib Hussain",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Right Arm Medium"
+  },
+  "16": {
+    "full_name": "Shivang Kumar",
+    "team": "SRH",
+    "batting_style": "Right Handed",
+    "bowling_style": "Left Arm Unorthodox"
+  }
+}

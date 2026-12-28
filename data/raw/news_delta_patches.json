@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.1",
+  "applied_at_utc": "2026-12-16T04:35:00Z",
+  "official_source_timestamp": "2026-12-16T01:21:53.715Z",
+  "notes": "Official TATA IPL 2027 Dec 15 shortlist PDF + Dec 16 BFF API already incorporate 18 late additions (Sr. 283-300), 4 pre-PDF withdrawals (Sr. 3, 17, 75, 129), and retained-player pullouts for Mitchell Marsh (LSG +3.40 Cr -> 50.85 Cr) and Marco Jansen (PBKS +7.00 Cr -> 24.60 Cr). Patches below mark partial-availability and eve-of-auction withdrawn overseas players as eligible=False in place, and apply Liam Livingstone's Dec 16 morning IPL pullout (CSK +6.00 Cr -> 34.05 Cr, 7 open slots).",
+  "player_patches": [
+    {
+      "serial_no": 1,
+      "player_name": "Bevon Jacobs",
+      "country": "New Zealand",
+      "action": "set_ineligible",
+      "eligible": false,
+      "availability_pct": 10,
+      "reason": "partial_availability_overseas_psl_post_may2",
+      "source_urls": [
+        "https://www.iplt20.com/auction/2027",
+        "https://www.crictracker.com/",
+        "https://www.thecricpanda.com/"
+      ],
+      "reported_at_utc": "2026-12-15T18:00:00Z"
+    },
+    {
+      "serial_no": 2,
+      "player_name": "Daryl Mitchell",
+      "country": "New Zealand",
+      "action": "set_ineligible",
+      "eligible": false,
+      "availability_pct": 0,
+      "reason": "withdrawn_or_partial_overseas_psl_lahore_qalandars",
+      "source_urls": [
+        "https://www.rediff.com/",
+        "https://www.crictracker.com/"
+      ],
+      "reported_at_utc": "2026-12-15T19:00:00Z"
+    },
+    {
+      "serial_no": 5,
+      "player_name": "Pathum Nissanka",
+      "country": "Sri Lanka",
+      "action": "set_ineligible",
+      "eligible": false,
+      "availability_pct": 25,
+      "reason": "partial_availability_overseas_psl_karachi_kings_post_may2",
+      "source_urls": [
+        "https://www.hindustantimes.com/",
+        "https://www.crictracker.com/"
+      ],
+      "reported_at_utc": "2026-12-15T18:30:00Z"
+    },
+    {
+      "serial_no": 15,
+      "player_name": "Wanindu Hasaranga",
+      "country": "Sri Lanka",
+      "action": "set_ineligible",
+      "eligible": false,
+      "availability_pct": 25,
+      "reason": "partial_availability_overseas_psl_quetta_gladiators_post_may2",
+      "source_urls": [
+        "https://www.hindustantimes.com/",
+        "https://www.crictracker.com/"
+      ],
+      "reported_at_utc": "2026-12-15T18:30:00Z"
+    },
+    {
+      "serial_no": 79,
+      "player_name": "Will Sutherland",
+      "country": "Australia",
+      "action": "set_ineligible",
+      "eligible": false,
+      "availability_pct": 0,
+      "reason": "withdrawn_psl_quetta_gladiators",
+      "source_urls": [
+        "https://www.crex.com/"
+      ],
+      "reported_at_utc": "2026-12-15T17:00:00Z"
+    }
+  ],
+  "retained_withdrawals_verified_in_official_feed": [
+    {
+      "team": "LSG",
+      "player_name": "Mitchell Marsh",
+      "purse_adjustment_cr": 3.4,
+      "verified_purse_cr": 50.85,
+      "verified_retained_count": 17,
+      "verified_overseas_retained": 4,
+      "source": "iplt20.com BFF API 2026-12-16T01:21:53Z"
+    },
+    {
+      "team": "PBKS",
+      "player_name": "Marco Jansen",
+      "purse_adjustment_cr": 7.0,
+      "verified_purse_cr": 24.6,
+      "verified_retained_count": 18,
+      "verified_overseas_retained": 5,
+      "source": "iplt20.com BFF API 2026-12-16T01:21:53Z"
+    }
+  ],
+  "retained_withdrawal_patches": [
+    {
+      "team": "CSK",
+      "player_name": "Liam Livingstone",
+      "purse_credit_lakh": 600,
+      "purse_credit_cr": 6.0,
+      "reason": "retired_from_ipl_psl_karachi_kings_deal",
+      "source_urls": [
+        "https://www.livemint.com/",
+        "https://www.hindustantimes.com/",
+        "https://www.newindianexpress.com/"
+      ],
+      "reported_at_utc": "2026-12-16T04:30:00Z"
+    }
+  ],
+  "pre_pdf_removed_serials": [
+    {
+      "serial_no": 3,
+      "note": "Removed prior to Dec 15 official PDF (withdrawn overseas)"
+    },
+    {
+      "serial_no": 17,
+      "note": "Removed prior to Dec 15 official PDF (withdrawn WK)"
+    },
+    {
+      "serial_no": 75,
+      "note": "Removed prior to Dec 15 official PDF (withdrawn AL)"
+    },
+    {
+      "serial_no": 129,
+      "note": "Removed prior to Dec 15 official PDF (withdrawn)"
+    }
+  ]
+}
